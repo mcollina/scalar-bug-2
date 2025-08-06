@@ -1,0 +1,17 @@
+{
+  "name": "jumbled-trappings",
+  "scripts": {
+    "start": "platformatic start",
+    "test": "borp"
+  },
+  "devDependencies": {
+    "fastify": "^5.0.0",
+    "borp": "^0.20.0"
+  },
+  "dependencies": {
+    "@platformatic/db": "^2.73.1"
+  },
+  "engines": {
+    "node": "^22.14.0 || ^20.6.0"
+  }
+}

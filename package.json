@@ -1,0 +1,21 @@
+{
+  "name": "scalar-bug-2",
+  "scripts": {
+    "start": "platformatic start"
+  },
+  "devDependencies": {
+    "fastify": "^5.0.0",
+    "borp": "^0.20.0"
+  },
+  "dependencies": {
+    "@platformatic/runtime": "^2.73.1",
+    "platformatic": "^2.73.1",
+    "wattpm": "^2.73.1"
+  },
+  "engines": {
+    "node": "^18.8.0 || >=20.6.0"
+  },
+  "workspaces": [
+    "services/*"
+  ]
+}
